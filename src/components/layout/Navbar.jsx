@@ -9,11 +9,11 @@ const links = [
 ];
 
 const Navbar = () => {
-  const [activeLink, setActiveLink] = useState("#projects");
+  const [activeLink, setActiveLink] = useState("");
 
   useEffect(() => {
     const handleHashChange = () => {
-      setActiveLink(window.location.hash || "#projects");
+      setActiveLink(window.location.hash || "");
     };
 
     handleHashChange();
