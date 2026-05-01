@@ -2,7 +2,7 @@ const Skills = () => {
   return (
     <section id="skills" className="py-section-gap max-w-[1200px] mx-auto px-6">
       <div className="text-center mb-unit-xl">
-        <h2 className="font-h2 text-h2 text-on-surface">Technical Arsenal</h2>
+        <h2 className="font-h2 text-h2 text-on-surface">Technical Skills</h2>
         <p className="font-body-md text-body-md text-on-surface-variant mt-unit-sm">
           The tools and technologies I use to build world-class products
         </p>
